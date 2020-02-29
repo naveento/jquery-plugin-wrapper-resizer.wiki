@@ -8,5 +8,10 @@ Node.js:
 
 Directly:
 `<script src="jquery-plugin-wrapper-resizer.js"></script>`
+
+### Unit testing:
+
+run static test.html file which is available in source code.
+
 ### License
 ### MIT
